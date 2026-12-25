@@ -2,6 +2,6 @@
 
 ## v0.1 — 2026-12-20
 
-- Initial public source release candidate with shared core, desktop and headless builds.
-- Added branded documentation, compatibility register, build automation and release validation.
-- No emulation core behavior changes in the packaging pass.
+- Initial source release candidate with shared core, desktop and headless builds.
+- Documentation, compatibility register, build automation and release validation.
+- Release preparation did not change emulation core behavior.
