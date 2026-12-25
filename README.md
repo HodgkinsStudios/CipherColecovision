@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ciphercolecovision-logo.png" width="144" alt="CipherColecoVision logo" />
+  <img src="assets/ciphercolecovision-logo.png" width="460" alt="CipherColecoVision logo" />
 </p>
 <h1 align="center">CipherColecoVision</h1>
 <p align="center"><strong>ColecoVision emulation for Linux</strong><br />Independent C++17 core · SDL2 desktop frontend · Hardware testing</p>
@@ -30,9 +30,8 @@ CipherColecoVision is an independent ColecoVision emulator by HodgkinsStudios, f
 
 **Platform support:** Linux (available), Windows and macOS (coming soon).
 
-## What's new in 0.1
+## Features
 
-- Initial public source release candidate.
 - Z80A CPU, TMS9918A/TMS9929A video, SN76489A sound, MegaCart and Super Game Module support.
 - Standard, Super Action and Roller/Wheel controller modes.
 - Shared core library, desktop and headless execution.
@@ -42,7 +41,7 @@ CipherColecoVision is an independent ColecoVision emulator by HodgkinsStudios, f
 
 ## Desktop experience
 
-Six compact menus (File, Emulation, View, Settings, Tools and Help), Light/Dark/System appearance, tabbed preferences, keyboard and gamepad remapping, BIOS import, drag-and-drop ROM loading and optional Cairo typography.
+Six menus (File, Emulation, View, Settings, Tools and Help), Light/Dark/System appearance, tabbed preferences, keyboard and gamepad remapping, BIOS import, drag-and-drop ROM loading and optional Cairo typography.
 
 [Desktop user guide](docs/USER_GUIDE.md)
 
@@ -55,7 +54,7 @@ Six compact menus (File, Emulation, View, Settings, Tools and Help), Light/Dark/
 | FAIL | 3 | 0.99% |
 | **Total** | **303** | **100.00%** |
 
-The supplied December 20, 2026 sweep report records 296/299 passing entries after excluding four non-game BIOS/diagnostic warnings. Two failed entries are reported bad dumps; one is a specialized controller test cartridge. A PASS indicates startup/entry, not complete gameplay. This packaging pass did not rerun the ROM sweep.
+The recorded December 20, 2026 sweep report records 296/299 passing entries after excluding four non-game BIOS/diagnostic warnings. Two failed entries are reported bad dumps; one is a specialized controller test cartridge. A PASS indicates startup/entry, not complete gameplay. The results are historical and have not been independently reproduced for this documentation revision.
 
 [Complete compatibility register](docs/COMPATIBILITY.md) · [CSV inventory](docs/COMPATIBILITY.csv)
 
@@ -75,6 +74,7 @@ Physical analog audio mixing, cycle-level VDP bus contention and exhaustive hard
 ## Build from source
 
 ```bash
+sudo apt-get update
 sudo apt-get install build-essential cmake zlib1g-dev libsdl2-2.0-0 zenity
 ./build.sh
 ./build/CipherColecoVision
