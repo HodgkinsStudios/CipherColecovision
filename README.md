@@ -28,6 +28,8 @@ CipherColecoVision is an independent ColecoVision emulator by HodgkinsStudios, f
 | :---: | :---: |
 | **97.7%** (296 / 303) | **73 / 73** |
 
+**Platform support:** Linux (available), Windows and macOS (coming soon).
+
 ## What's new in 0.1
 
 - Initial public source release candidate.
@@ -78,7 +80,7 @@ sudo apt-get install build-essential cmake zlib1g-dev libsdl2-2.0-0 zenity
 ./build/CipherColecoVision
 ```
 
-Import your own 8 KB OS7 BIOS before opening a cartridge. Windows desktop support is not ready.
+Import your own 8 KB OS7 BIOS before opening a cartridge. Windows and macOS desktop support is not yet available.
 
 ## Documentation
 
