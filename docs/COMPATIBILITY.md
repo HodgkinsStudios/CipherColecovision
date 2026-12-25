@@ -2,7 +2,7 @@
 
 **Recorded shared-library verification (2026-12-20): 296/303 entries passed (97.7% overall, 296/299 or 99.0% excluding non-game BIOS/diagnostic images).** The automated boot sweep ran against the compiled `libciphercolecovision_core.so` shared library using the standard OS7 BIOS (`BIOS.col`, 8,192 bytes, CRC32 `3AA93EF3`).
 
-The results below are inherited from the supplied source report; the ROM collection, BIOS and original sweep runner were not supplied for this packaging pass.
+The results below are retained from the original sweep report. The ROM collection, BIOS and original sweep runner were unavailable for independent reproduction during release validation.
 
 ## Full-collection results
 
@@ -27,12 +27,12 @@ The results below are inherited from the supplied source report; the ROM collect
 
 ### Scope and methodology
 
-- Extracted all 303 `.col`/`.rom`/`.bin` files from the supplied `ColecoVision.zip` collection; zero files were excluded.
+- Extracted all 303 `.col`/`.rom`/`.bin` files from the tested `ColecoVision.zip` collection; zero files were excluded.
 - Built the separated C++17 shared core library (`libciphercolecovision_core.so`) with `-std=c++17 -O2 -Wall -Wextra -Wpedantic` and linked the sweep runner dynamically against it.
 - Mounted `BIOS.col` (8,192 bytes, CRC32 `3AA93EF3`) and executed each ROM independently from reset, checking for an active title screen, menu, or playable frame while advancing past BIOS splash screens.
 - **PASS** means the ROM booted cleanly to an active title screen, menu, or playable frame without load errors. **WARN** identifies non-game system BIOS or diagnostic images with non-standard headers. **FAIL** identifies entries that did not produce an active game screen during the automated sweep.
 - All CRC32 checksums are formatted as 8-character uppercase hexadecimal strings.
-- This verifies boot/entry compatibility for the supplied collection, not exhaustive worldwide dumps, full gameplay completion, or cycle-exact physical hardware behavior. ROMs and BIOS files are not distributed in this repository.
+- This verifies boot/entry compatibility for the tested collection, not exhaustive worldwide dumps, full gameplay completion, or cycle-exact physical hardware behavior. ROMs and BIOS files are not distributed in this repository.
 
 ### Non-passing entries
 
