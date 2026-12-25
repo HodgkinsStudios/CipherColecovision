@@ -47,6 +47,8 @@ Six menus (File, Emulation, View, Settings, Tools and Help), Light/Dark/System a
 
 ## Compatibility
 
+Compatibility testing used the ROM collection available to HodgkinsStudios at the time of testing. The collection is not exhaustive; additional games, regional releases, revisions, translations, prototypes and homebrew may remain untested. All reported compatibility percentages apply only to the tested collection.
+
 | Status | Entries | Share |
 | :--- | ---: | ---: |
 | PASS | 296 | 97.69% |
