@@ -1,6 +1,6 @@
 # v0.1 validation
 
-Packaging validation, December 20, 2026.
+Recorded release validation: December 20, 2026.
 
 | Check | Result |
 | :--- | :--- |
@@ -16,4 +16,4 @@ Packaging validation, December 20, 2026.
 | Windows build | Not run; desktop uses POSIX dynamic loading |
 | GitHub Actions | Configured, not executed remotely |
 
-The supplied compatibility report is retained as historical evidence, not a fresh ROM test. The unit suite is not an independent physical hardware accuracy benchmark. The desktop compiler reports existing misleading-indentation warnings in UI headers. No emulation core source was changed during packaging.
+The original compatibility report is retained as historical evidence, not a fresh ROM test. The unit suite is not an independent physical hardware accuracy benchmark. The desktop compiler reports existing misleading-indentation warnings in UI headers. No emulation core source was changed during release preparation.
