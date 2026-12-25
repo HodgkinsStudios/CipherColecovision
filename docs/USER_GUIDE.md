@@ -1,4 +1,4 @@
-# Desktop user guide
+# CipherColecoVision desktop user guide
 
 ## Getting started
 
@@ -7,7 +7,7 @@ Build and launch the emulator, select **Import BIOS...** and choose your own 8 K
 ## Desktop features
 
 - **Light / Dark / System Appearance**: Auto-detects GNOME/GTK `color-scheme` via optional `libgio-2.0.so.0`; switchable in **Settings → Preferences → General**.
-- **Optional Cairo Typography**: Dynamically loads `libcairo.so.2` for crisp sans-serif text with an LRU texture cache, falling back seamlessly to the embedded 5×7 bitmap font (force fallback with `CIPHERCV_BITMAP_FONT=1`).
+- **Optional Cairo Typography**: Dynamically loads `libcairo.so.2` for sans-serif text with an LRU texture cache, falling back to the embedded 5×7 bitmap font (force fallback with `CIPHERCV_BITMAP_FONT=1`).
 - **Dynamic SDL2 Runtime Loading**: Loads `libSDL2-2.0.so.0` via `dlopen` — compiles and runs on Ubuntu without `libsdl2-dev` headers.
 - **Top Menu Bar & Status Bar**: `File | Emulation | View | Settings | Tools | Help` with hover/selection highlights, nested submenus, radio/checkbox marks, full keyboard navigation (`Tab` / `Ctrl+F1`), and toggleable bottom status bar.
 - **Tabbed Preferences Window**: `General`, `Video`, `Audio`, `Input`, `Emulation`, and `Hardware` tabs with scroll support and immediate apply (confirmation modal before changing NTSC/PAL while a ROM is loaded).
@@ -20,7 +20,7 @@ Build and launch the emulator, select **Import BIOS...** and choose your own 8 K
 ## Data and imported files
 
 - **Linux**: `~/.local/share/HodgkinsStudios/CipherColecoVision/`
-- **Windows**: `%LOCALAPPDATA%\HodgkinsStudios\CipherColecoVision\`
+- **Windows (planned desktop port; data path defined)**: `%LOCALAPPDATA%\HodgkinsStudios\CipherColecoVision\`
 
 ```
 CipherColecoVision/
