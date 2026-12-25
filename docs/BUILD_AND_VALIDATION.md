@@ -1,8 +1,9 @@
-# Build and validation
+# Building and validating CipherColecoVision
 
 ## Ubuntu / Linux
 
 ```bash
+sudo apt-get update
 sudo apt-get install build-essential cmake zlib1g-dev libsdl2-2.0-0 zenity
 ./build.sh
 ./build/CipherColecoVision
@@ -19,7 +20,7 @@ ctest --test-dir build-headless --output-on-failure
 ./build-headless/CipherColecoVision --bios /path/to/coleco.rom --headless 120 /path/to/game.col
 ```
 
-Windows core/headless support is experimental and unverified; the desktop currently uses POSIX dynamic loading and is not supported on Windows. No Windows binaries are promised.
+Windows core/headless support is experimental and unverified; the desktop currently uses POSIX dynamic loading and is not supported on Windows. Windows and macOS desktop ports are planned; no release date is established.
 
 ## Validation scope
 
